@@ -13,6 +13,6 @@ The website serves as a learning tool for students to upload their lecture notes
 # Task Delegation
 * User stories: Jennifer and Robin
 * Sub-user stories: everyone
-* Wiki: Jennifer
+* Wiki/Minutes Tracking: Jennifer
 * README: everyone
 * Pull Request Review: ? 
