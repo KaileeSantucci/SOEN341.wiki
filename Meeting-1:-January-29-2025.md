@@ -15,7 +15,9 @@ Robin
 Kailee
 * Most comfortable with: Java
 * Familiar with: JS, CSS, SQL, 
+* Zero python knowledge
 * Dislike: json
+* Like: Frontend, backend
 
 Jennifer
 * Most comfortable with: Java
@@ -28,6 +30,15 @@ Osama
 * Familiar with: CSS, HTML, C++, Python
 * Dislike: Front end
 * Like: Managing teams, scheduling, review, anything to do with Quality Control
+
+Riad
+* Can use: C++, JS, CSS, HTML, C#,Python
+* Platforms: I like Visual Studio code since it works on all devices.
+* Notes:
+* Best at backend work (I can do frontend, but it will look like a 2008 website).
+* I know how to do basic web hosting.
+* We can create a website in Python.
+
 
 
 # Questions
