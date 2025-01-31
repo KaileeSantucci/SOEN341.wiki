@@ -39,6 +39,14 @@ Riad
 * I know how to do basic web hosting.
 * We can create a website in Python.
 
+Jack
+
+* Web programming: Frontend(HTML5, CSS, JS), Backend (SQL, AJAX), Phpmyadmin
+* Knowledge on ‘Ruby on Rails’
+* Other: python, C, java, functional programming, assembly (intelx86), octave
+* No preference
+* Platforms: IntelliJ, VScode
+
 
 
 # Questions
