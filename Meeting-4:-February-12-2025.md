@@ -8,3 +8,7 @@ The purpose of this meeting is to view each team member's UI rough draft/sketch 
 [Kailee UI Sketch.pdf](https://github.com/user-attachments/files/18760976/Kailee.UI.Sketch.pdf)
 
 [Riad UI Sketch.pdf](https://github.com/user-attachments/files/18760977/Riad.UI.Sketch.pdf)
+
+# Poll Outcome
+
+# UI Features to Retain
