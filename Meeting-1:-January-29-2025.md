@@ -1,3 +1,5 @@
+Members Present: Jennifer, Robin, Kailee, Riad, Osamah, Jack
+
 This first meeting was set up to discuss the topic and theme of our website, the programming tools that each team member is most familiar with, and to raise some questions regarding the grading rubric of the first sprint. We've established that the bulk of the first sprint would have to be done by Friday as some team members can only meet then due to scheduling conflicts for the weekend before the deadline. A following meeting will be set up for Friday January 31.
 
 # Programming Tools
