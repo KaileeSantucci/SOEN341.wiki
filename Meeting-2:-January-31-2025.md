@@ -1,3 +1,5 @@
+Members Present: Jennifer, Robin, Kailee, Riad, Osamah, Jack
+
 The purpose of this meeting was to settle on a theme for the website, to the programming tools and to establish what the 4th feature is. Tasks were also delegated for Sprint 1.
 
 # Description and Features
