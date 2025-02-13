@@ -15,6 +15,13 @@ Decided to combine Jennifer's welcome page to Kailee's UI Sketches.
 
 # UI Features to Retain````
 
+# Useful CSS webpages
+https://www.aliciasykes.com/blog/super-useful-css-resources-#property-generators
+
+https://getcssscan.com/css-box-shadow-examples
+
+https://animista.net/
+
 # Logo and App Name  
 Decided on the name StudySpace for the web app and designed a few possible logos for the application.
 Logo option1:
